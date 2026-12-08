@@ -1,5 +1,7 @@
 # Mi Compra
 
+**https://kin85.github.io/mi-compra/**
+
 Lista de la compra con **productos y precios reales de Consum**. Busca en el
 catálogo de la tienda, añade productos y calcula el total de la compra mientras
 la haces.
@@ -62,6 +64,10 @@ npm run typecheck
 La Action compila con `BASE_PATH=/mi-compra/`, que es la ruta del proyecto en
 GitHub Pages. Si usas un dominio propio o un repo `usuario.github.io`, cambia
 ese valor por `/`.
+
+> GitHub pausa los flujos programados tras 60 días sin actividad en el
+> repositorio. Si los precios dejan de actualizarse, entra en **Actions** y
+> pulsa **Run workflow**; con eso se reactiva.
 
 ## Estructura
 
