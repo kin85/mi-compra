@@ -1,0 +1,13 @@
+node_modules
+dist
+dev-dist
+*.local
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# El catálogo se genera con `npm run catalog` (y en CI antes del build).
+public/data/catalog.json
+public/data/meta.json
